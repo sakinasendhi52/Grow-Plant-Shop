@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-Bold.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-Black.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-ExtraBold.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-ExtraBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-Light.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-Medium.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-Regular.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Frank Ruhl Libre';
+    src: url('../fonts/FrankRuhlLibre-SemiBold.woff2') format('woff2'),
+        url('../fonts/FrankRuhlLibre-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+

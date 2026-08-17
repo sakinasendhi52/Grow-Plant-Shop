@@ -1,0 +1,24 @@
+h1,h2,h3,h4,h5,h6,p,div,span{
+  font-family: "Frank Ruhl Libre", serif;
+}
+.img-hover{
+    transition-property: transform;
+    transition-duration: 0.5s;
+    transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.img-hover:hover{
+    transform: scale(1.1);
+}
+button {
+    transition: transform 0.2s ease-in-out;
+    font-size: 13px !important;
+}
+button:hover {
+    transform: scale(0.9);
+}
+.link,button{
+    font-family: 'Rubik', sans-serif !important;
+}
+.link:hover{
+    color: rgb(0, 171, 132) !important;
+}

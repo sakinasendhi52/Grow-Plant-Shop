@@ -1,0 +1,33 @@
+/* Styles */
+.testimonial{
+    position: relative;
+    background-image: url(./assets/images/testimonials/testimonial-bg.png);
+    width: 100%;
+    height: 800px;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+}
+.testimonial::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.778);
+  z-index: 0;
+}
+.testimonial .container {
+  position: relative;
+  z-index: 1;
+}
+.testimonial-card{
+    width: 500px;
+    height: 260px;
+    background-color: white;
+    padding: 40px;
+    margin: 20px;
+}
+footer{
+    background-color: #050A00;
+}
