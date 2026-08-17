@@ -169,7 +169,7 @@ npm run dev
 ## 📸 Screenshot
 
 ### Full Page
-<img src="assets/output/output.png" width="800" alt="GROW Plant Shop">
+<img src="src/assets/output/output.png" width="800" alt="GROW Plant Shop">
 
 ---
 
@@ -178,8 +178,8 @@ npm run dev
 | | |
 |---|---|
 | 🔗 Live Demo | [Grow - Plant Shop](https://plants-website-project.netlify.app/) |
-| 🎥 Project Walkthrough | [Project Explanation] |
-| 🎥 Project Recording | [Project Video] |
+| 🎥 Project Walkthrough | [Project Explanation](https://drive.google.com/file/d/10v1F8i2jPsA-1gUysQwj8MKI6ZNwEAiD/view?usp=sharing) |
+| 🎥 Project Recording | [Project Video](https://drive.google.com/file/d/1KfMAKALMrzVHdSfqWLxojwLN0n_JvYCB/view?usp=sharing) |
 
 ---
 
